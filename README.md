@@ -132,7 +132,7 @@ Three collections are created automatically by Mongoose on first use:
 
 ## Deployment
 
-**Live API URL:** *(add your deployed URL here once deployed)*
+**Live API URL:** *https://library-management-system-h8xl.onrender.com*
 
 ## Author
 
